@@ -1,0 +1,4 @@
+## B+ Tree Implementation in C++
+
+A from-scratch implementation of a B+ Tree supporting insertions, point queries, and range queries.
+This project demonstrates core data structure design concepts used in **database indexing and storage engines**.
